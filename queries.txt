@@ -1,0 +1,7 @@
+from tickets.models import Ticket, Category
+
+# All high-priority tickets
+Ticket.objects.filter(priority="High")
+
+# Count tickets in the Network category
+Category.objects.get(name="Network").tickets.count()
