@@ -81,3 +81,4 @@ Do not include `.venv` in the final ZIP. The `.git` folder can be kept in your w
 - Replace the example project folder name with your Student ID folder name if required by your instructor.
 - The included `SECRET_KEY` is for local coursework only, not production.
 - Bootstrap is loaded from its CDN, so an internet connection is needed for Bootstrap styling.
+# F24_BSAI_A_0003_Finalterm
